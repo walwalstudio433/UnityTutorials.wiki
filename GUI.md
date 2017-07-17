@@ -8,6 +8,7 @@
 * 에셋스토어에서는 이제 Unity 5 GUI 기반 에셋(인벤토리 등)들이 많아지는 추세
 
 ### Unity5 GUI 공부할 때 좋은 참고사이트
+* [유니티 - 매뉴얼: 캔버스 - Unity - Manual](https://docs.unity3d.com/kr/current/Manual/UICanvas.html)
 * [유니티(Unity) 캔버스 UI 컴포넌트 정리](http://cksl.tistory.com/105) 
 * [유니티 - 매뉴얼: 기본적인 레이아웃 - Unity - Manual](https://docs.unity3d.com/kr/current/Manual/UIBasicLayout.html)
 * [[Unity 5] UI - 앵커(Anchor)와 앵커 프리셋(Anchor Presets) 다루기](http://blog.danggun.net/4431)
